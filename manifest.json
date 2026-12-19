@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "ইসমাইল বিডি সপ | Ismail BD Shop",
+  "short_name": "ইসমাইল বিডি",
+  "description": "বাংলাদেশের নামাজ ও রমজান সময়সূচি, কুরআন, তাসবিহ, হাদিস, জব ও কুইজ এবং হালাল ই-কমার্স অ্যাপ।",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "bn",
+  "dir": "ltr",
+  "theme_color": "#047857",
+  "background_color": "#090F0E",
+  "categories": ["shopping", "lifestyle", "education"],
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
