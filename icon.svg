@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#026E6A" />
+      <stop offset="55%" stop-color="#03714A" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bgGrad)" />
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="url(#goldGrad)" stroke-width="6" stroke-opacity="0.55" />
+  <!-- Golden Crescent -->
+  <path d="M258 76c-54 0-98 44-98 98s44 98 98 98c28 0 53-11 71-29-14 6-30 9-47 9-48 0-88-39-88-88 0-43 30-78 70-87-2-1-4-1-6-1z" fill="url(#goldGrad)" />
+  <!-- 8-Point Golden Islamic Star -->
+  <g transform="translate(290 152)">
+    <rect x="-26" y="-26" width="52" height="52" fill="#10B981" stroke="url(#goldGrad)" stroke-width="6" />
+    <rect x="-26" y="-26" width="52" height="52" fill="#10B981" stroke="url(#goldGrad)" stroke-width="6" transform="rotate(45)" />
+  </g>
+  <!-- Shopping Bag Handle -->
+  <path d="M214 258v-28c0-23 19-42 42-42s42 19 42 42v28" fill="none" stroke="url(#goldGrad)" stroke-width="14" stroke-linecap="round" />
+  <!-- Ornate Shopping Bag Body -->
+  <path d="M168 256h176l18 178H150z" fill="#065F46" stroke="url(#goldGrad)" stroke-width="10" stroke-linejoin="round" />
+  <!-- Mosque Arch Silhouette inside Shopping Bag -->
+  <path d="M204 434v-88c0-30 52-52 52-52s52 22 52 52v88z" fill="#047857" stroke="url(#goldGrad)" stroke-width="7" />
+  <path d="M234 434v-54c0-18 22-30 22-30s22 12 22 30v54z" fill="#FFFFFF" />
+</svg>
